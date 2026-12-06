@@ -3,9 +3,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 // Gọi qua proxy của Next.js (khai báo trong next.config.ts) để tránh lỗi CORS và http/https.
-const API_URL = "https://personalfinance.runasp.net/api/StationData";
-const INDEX_API_URL = "https://personalfinance.runasp.net/api/stationdata/index";
-const LATEST_API_URL = "https://personalfinance.runasp.net/api/StationData/latest";
+const API_URL = "https://personalfinance.tryasp.net//api/StationData";
+const INDEX_API_URL = "https://personalfinance.tryasp.net/stationdata/index";
+const LATEST_API_URL = "https://personalfinance.tryasp.net/api/StationData/latest";
 const REFRESH_MS = 5 * 60 * 1000; // cập nhật giá trị mới mỗi 5 phút
 const FLOW_UNIT = "m³/h"; // đơn vị lưu lượng
 
