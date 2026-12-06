@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 const API_URL = "https://personalfinance.tryasp.net/api/StationData";
 const INDEX_API_URL = "https://personalfinance.tryasp.net/api/stationdata/index";
 const LATEST_API_URL = "https://personalfinance.tryasp.net/api/StationData/latest";
-const REFRESH_MS = 5 * 60 * 1000; // cập nhật giá trị mới mỗi 5 phút
+const REFRESH_MS = 1 * 60 * 1000; // cập nhật giá trị mới mỗi 5 phút
 const FLOW_UNIT = "m³/h"; // đơn vị lưu lượng
 
 const STATIONS = ["1725a", "1725b"] as const;
